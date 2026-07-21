@@ -1,16 +1,14 @@
-# 2 Tickets to Freedom
+# 2 Tickets to Freedom — Android
 
-A mobile-first, installable web app prototype for the "2 Tickets to Freedom" dashboard.
+This repository contains the Android version of **2 Tickets to Freedom**.
 
-## Open it locally
+## Build the APK on GitHub
 
-Open `index.html` in a browser for the prototype. For the installable/offline PWA version, serve this folder locally (for example with any simple local web server) and open the address on your phone and computer.
+1. Open the **Actions** tab.
+2. Select **Build Android APK**.
+3. Click **Run workflow**.
+4. Open the completed workflow run.
+5. Download **2-Tickets-to-Freedom-APK** from the Artifacts section.
+6. Unzip it and install `app-debug.apk` on your Android phone.
 
-## Included screens
-
-- Home: interest saved, ticket progress, The Castle, Oh, Shit!, and Funtimes
-- Tickets: the two passenger tickets and mortgage journey
-- Moments: Funtimes, Oh, Shit!, and milestones
-- Settings: local, device-only personalisation
-
-The public version starts with generic demo values. Changes are stored only in the browser on the device where they are entered; no financial calculations, accounts, or banking connections are included.
+The APK is a private test build signed automatically with Android's debug signing key.
