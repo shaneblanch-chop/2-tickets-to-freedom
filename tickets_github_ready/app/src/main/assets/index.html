@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101010" />
+  <meta name="description" content="A personal visual progress dashboard for two tickets to freedom." />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+  <title>2 Tickets to Freedom</title>
+</head>
+<body>
+  <main class="app-shell" aria-live="polite">
+    <section class="page is-active" data-page="home" aria-labelledby="home-title">
+      <header class="masthead">
+        <div class="ticket-dots" aria-label="Two tickets"><span></span><span></span></div>
+        <p class="eyebrow">YOUR JOURNEY</p>
+        <h1 id="home-title">2 Tickets<br />to Freedom</h1>
+        <p class="greeting" id="greeting"></p>
+      </header>
+      <button class="hero-card tap-card" type="button" data-next="tickets" aria-label="Open Tickets">
+        <div class="card-kicker"><span class="red-dot"></span> BANK INTEREST SAVED</div>
+        <strong id="interest-saved">$25,600</strong>
+        <p id="bank-line">The bank didn't get this.</p>
+        <span class="card-action">See the damage <span aria-hidden="true">→</span></span>
+      </button>
+      <section class="ticket-progress" aria-labelledby="ticket-progress-value">
+        <div class="section-heading">
+          <div><p class="eyebrow">TICKET PROGRESS</p><h2 id="ticket-progress-value">54%</h2></div>
+          <p class="small-copy">Every month<br />counts.</p>
+        </div>
+        <div class="progress-track" id="ticket-progress-track" role="progressbar" aria-label="Ticket progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="54"><span id="ticket-progress-bar" style="width:54%"></span></div>
+      </section>
+      <section class="fund-list" aria-label="Your funds">
+        <button class="fund-row" type="button" data-next="tickets"><span class="fund-icon castle" aria-hidden="true">⌂</span><span class="fund-copy"><span class="fund-name">THE CASTLE</span><span>One step closer.</span></span><span class="fund-value"><span id="castle-balance">$184k</span><span id="castle-target-label">target $60k</span></span></button>
+        <button class="fund-row" type="button" data-next="moments"><span class="fund-icon shit" aria-hidden="true">!</span><span class="fund-copy"><span class="fund-name">OH, SHIT!</span><span>'Cause life can be a bitch.</span></span><span class="fund-value"><span id="oh-shit-balance">$18k</span><span id="oh-shit-target-label">of $30k</span></span></button>
+        <button class="fund-row" type="button" data-next="moments"><span class="fund-icon fun" aria-hidden="true">✦</span><span class="fund-copy"><span class="fund-name">FUNTIMES</span><span>Life's for livin'.</span></span><span class="fund-value"><span id="funtimes-balance">$2.4k</span><span>ready to use</span></span></button>
+      </section>
+    </section>
+
+    <section class="page" data-page="tickets" aria-labelledby="tickets-title" hidden>
+      <header class="page-header"><p class="eyebrow">THE JOURNEY</p><h1 id="tickets-title">Tickets</h1><p>Two seats. One destination.</p></header>
+      <section class="ticket-board">
+        <div class="boarding-card"><span class="ticket-stub">01</span><p class="eyebrow">PASSENGER</p><h2 id="ticket-passenger-one">Alex</h2><p>On track for departure at 63.</p><div class="mini-track"><span style="width:73%"></span></div><strong>73% ready</strong></div>
+        <div class="boarding-card"><span class="ticket-stub">02</span><p class="eyebrow">PASSENGER</p><h2 id="ticket-passenger-two">Casey</h2><p>Building the future fund.</p><div class="mini-track"><span style="width:61%"></span></div><strong>61% ready</strong></div>
+      </section>
+      <section class="detail-card"><p class="eyebrow">THE CASTLE</p><h2><span id="castle-detail-balance">$184,000</span> remaining</h2><p>At the current pace, the bank loses its claim in about 4 years.</p><div class="stat-line"><span>Interest avoided</span><strong id="ticket-interest-saved">$25,600</strong></div><div class="stat-line"><span>Next checkpoint</span><strong>$150,000</strong></div></section>
+    </section>
+
+    <section class="page" data-page="moments" aria-labelledby="moments-title" hidden>
+      <header class="page-header"><p class="eyebrow">LIFE, TOO</p><h1 id="moments-title">Moments</h1><p>Freedom is not just for later.</p></header>
+      <section class="moment-card fun-card"><p class="eyebrow">✦ FUNTIMES</p><h2 id="moment-funtimes-balance">$2,400</h2><p>Life's for livin'. The money set aside for the good stuff.</p><div class="stat-line"><span>Next adventure</span><strong>Asia 2027</strong></div></section>
+      <section class="moment-card shit-card"><p class="eyebrow">! OH, SHIT!</p><h2><span id="moment-oh-shit-balance">$18,000</span> <span id="moment-oh-shit-target">/ $30k</span></h2><p>'Cause life can be a bitch. This is your breathing room.</p><div class="progress-track" role="progressbar" aria-label="Oh, Shit fund progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span style="width:60%"></span></div></section>
+      <section class="milestone-list"><p class="eyebrow">MOMENTS TO CELEBRATE</p><div><span class="stamp done">✓</span><span>Mortgage below $200k</span></div><div><span class="stamp">○</span><span>Oh, Shit! fund hits $20k</span></div><div><span class="stamp">○</span><span>First cash-paid holiday</span></div></section>
+    </section>
+
+    <section class="page" data-page="settings" aria-labelledby="settings-title" hidden>
+      <header class="page-header"><p class="eyebrow">MAKE IT YOURS</p><h1 id="settings-title">Settings</h1><p>Your numbers are saved on this device only.</p></header>
+      <section class="settings-list">
+        <label>Passenger one<input id="passenger-one" value="Alex" aria-label="Passenger one name" /></label>
+        <label>Passenger two<input id="passenger-two" value="Casey" aria-label="Passenger two name" /></label>
+        <label>Castle balance<input id="castle-balance-input" value="$184k" aria-label="Castle balance" /></label>
+        <label>Castle target<input id="castle-target" value="$60k" aria-label="Castle target" /></label>
+        <label>Interest saved<input id="interest-saved-input" value="$25,600" aria-label="Interest saved" /></label>
+        <label>Oh, Shit! balance<input id="oh-shit-balance-input" value="$18k" aria-label="Oh Shit balance" /></label>
+        <label>Oh, Shit! target<input id="oh-shit-target" value="$30k" aria-label="Oh Shit target" /></label>
+        <label>Funtimes balance<input id="funtimes-balance-input" value="$2.4k" aria-label="Funtimes balance" /></label>
+        <label>Ticket progress<input id="ticket-progress-input" value="54%" aria-label="Ticket progress" /></label>
+      </section>
+      <button class="save-button" type="button" id="save-settings">Save changes</button>
+      <p class="save-note" id="save-note" role="status"></p>
+      <button class="install-button" type="button" id="install-app" hidden>Install 2 Tickets</button>
+      <p class="install-help" id="install-help">When this is on your phone, open it in Chrome and choose <strong>Install app</strong>.</p>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item is-active" type="button" data-nav="home"><span aria-hidden="true">●</span>Home</button>
+    <button class="nav-item" type="button" data-nav="tickets"><span aria-hidden="true">⌁</span>Tickets</button>
+    <button class="nav-item" type="button" data-nav="moments"><span aria-hidden="true">✦</span>Moments</button>
+    <button class="nav-item" type="button" data-nav="settings"><span aria-hidden="true">◌</span>Settings</button>
+  </nav>
+  <script src="app.js?v=8"></script>
+</body>
+</html>
